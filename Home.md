@@ -1,1 +1,2 @@
-Welcome to the QA-Bartlett-Pear-team wiki!
+
+**This is not a Blog page !!!!**
