@@ -1,0 +1,1 @@
+Entire Author article
