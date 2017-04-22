@@ -1,1 +1,1 @@
-aaa
+Collection of articles
